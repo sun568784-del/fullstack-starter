@@ -1,6 +1,6 @@
 services:
   postgres:
-    image: m.daocloud.io/docker.io/library/postgres:17-alpine
+    image: docker.m.daocloud.io/library/postgres:17-alpine
     restart: unless-stopped
     environment:
       POSTGRES_DB: ${POSTGRES_DB}

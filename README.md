@@ -2,7 +2,7 @@
 
 React + Vite frontend, Express API, PostgreSQL and Nginx in Docker Compose. Production traffic reaches only Nginx; the API and database remain on the private Compose network.
 
-The images use DaoCloud's public Docker Hub mirror (`m.daocloud.io`) so that pulls work more reliably from mainland China. Change the image prefixes back to Docker Hub if your server uses its own registry mirror.
+The images use DaoCloud's public Docker Hub mirror (`docker.m.daocloud.io`) so that pulls work more reliably from mainland China. Change the image prefixes back to Docker Hub if your server uses its own registry mirror.
 
 ## Local development
 

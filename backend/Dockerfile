@@ -1,4 +1,4 @@
-FROM m.daocloud.io/docker.io/library/node:24-alpine
+FROM docker.m.daocloud.io/library/node:24-alpine
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci --omit=dev
