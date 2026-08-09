@@ -1,0 +1,6 @@
+:root { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: #f5f7ff; background: #12172a; }
+body { margin: 0; min-width: 320px; }
+main { max-width: 680px; margin: 15vh auto; padding: 32px; border-radius: 18px; background: #202945; box-shadow: 0 18px 48px #0005; }
+h1 { margin: 0 0 20px; font-size: clamp(2rem, 7vw, 3.8rem); }
+.eyebrow { color: #94a9ff; letter-spacing: .08em; text-transform: uppercase; }
+.success { color: #82e6b5; }.error { color: #ffafb7; }
