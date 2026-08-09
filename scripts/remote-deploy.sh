@@ -10,6 +10,10 @@ flock -n 9 || { echo "Another deployment is running." >&2; exit 75; }
 
 cd "$deploy_path"
 test -f .env || { echo "Missing $deploy_path/.env; run bootstrap-server.sh first." >&2; exit 1; }
+set -a
+# Docker Compose and the health check must use the same application port.
+source .env
+set +a
 previous_commit="$(git rev-parse HEAD)"
 
 git fetch --quiet origin "$commit"
